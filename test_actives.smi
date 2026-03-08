@@ -1,0 +1,12 @@
+# Sample Active Molecules for Testing
+# Format: SMILES Name
+CC(=O)Oc1ccccc1C(=O)O Aspirin
+CC(C)Cc1ccc(cc1)C(C)C(=O)O Ibuprofen
+CN1C=NC2=C1C(=O)N(C(=O)N2C)C Caffeine
+CC(=O)NC1=CC=C(O)C=C1 Acetaminophen
+COc1ccc2[nH]c(S(=O)Cc3ncc(C)c(OC)c3C)nc2c1 Omeprazole
+OC(=O)c1cc(O)c(O)c(O)c1 Gallic_acid
+CC1(C)SC2C(NC(=O)Cc3ccccc3)C(=O)N2C1C(=O)O Penicillin_G
+CNCC(O)c1ccc(O)c(O)c1 Epinephrine
+CC(C)(C)NCC(O)c1cc(O)cc(O)c1 Terbutaline
+CCN(CC)C(=O)c1cc(OC)c(OC)c(OC)c1 Trimethobenzamide

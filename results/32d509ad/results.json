@@ -1,0 +1,1371 @@
+{
+  "job_id": "32d509ad",
+  "timestamp": "2026-03-08T09:45:40.963819",
+  "input_file": "32d509ad_actives.txt",
+  "actives": {
+    "count": 50,
+    "molecules": [
+      {
+        "name": "mol_0",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(OC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2C[C@@H]1CNC(=O)CO1",
+        "mw": 619.65,
+        "logp": 4.28,
+        "hbd": 1,
+        "hba": 9,
+        "tpsa": 108.54,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_1",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CCNC(=O)CO1",
+        "mw": 631.7,
+        "logp": 4.88,
+        "hbd": 1,
+        "hba": 8,
+        "tpsa": 99.31,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_2",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CCN1CCNC1=O",
+        "mw": 616.69,
+        "logp": 5.0,
+        "hbd": 1,
+        "hba": 7,
+        "tpsa": 93.32,
+        "rot_bonds": 7
+      },
+      {
+        "name": "mol_3",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CNC(=O)NC1",
+        "mw": 616.69,
+        "logp": 4.9,
+        "hbd": 2,
+        "hba": 7,
+        "tpsa": 102.11,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_4",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CCNC(=O)CC1",
+        "mw": 629.73,
+        "logp": 5.89,
+        "hbd": 1,
+        "hba": 7,
+        "tpsa": 90.08,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_5",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CNC(=O)N1",
+        "mw": 602.67,
+        "logp": 4.65,
+        "hbd": 2,
+        "hba": 7,
+        "tpsa": 102.11,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_6",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CNC(=O)C(C)O1",
+        "mw": 631.7,
+        "logp": 4.88,
+        "hbd": 1,
+        "hba": 8,
+        "tpsa": 99.31,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_7",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CN(S(C)(=O)=O)CCO1",
+        "mw": 681.79,
+        "logp": 4.63,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 107.59,
+        "rot_bonds": 7
+      },
+      {
+        "name": "mol_8",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)c(F)c24)C3)ccc2c1cc(C#N)n2CC1CNC(=O)CO1",
+        "mw": 635.67,
+        "logp": 4.63,
+        "hbd": 1,
+        "hba": 8,
+        "tpsa": 99.31,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_9",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2C(C)CCN1CCN(S(C)(=O)=O)CC1",
+        "mw": 722.88,
+        "logp": 5.5,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_10",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2Cc1ccc(=O)[nH]c1",
+        "mw": 611.67,
+        "logp": 5.71,
+        "hbd": 1,
+        "hba": 7,
+        "tpsa": 93.84,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_11",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CN(C)C(=O)CO1",
+        "mw": 631.7,
+        "logp": 4.83,
+        "hbd": 0,
+        "hba": 8,
+        "tpsa": 90.52,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_12",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CN(C)S(=O)(=O)CO1",
+        "mw": 667.76,
+        "logp": 4.59,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 107.59,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_13",
+        "smiles": "CCCCS(=O)(=O)N1CCN(C(C)Cn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)CC1",
+        "mw": 750.94,
+        "logp": 6.11,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 11
+      },
+      {
+        "name": "mol_14",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCNCC1",
+        "mw": 630.76,
+        "logp": 5.27,
+        "hbd": 1,
+        "hba": 8,
+        "tpsa": 76.25,
+        "rot_bonds": 7
+      },
+      {
+        "name": "mol_15",
+        "smiles": "COc1cc2c(cc1CN1CCC3(CC1)CN(c1ncnc4ccc(CC(F)(F)F)cc14)C3)cc(C#N)n2CC(C)N1CCN(S(C)(=O)=O)CC1",
+        "mw": 724.85,
+        "logp": 4.64,
+        "hbd": 0,
+        "hba": 10,
+        "tpsa": 110.83,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_16",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CNS(=O)(=O)CO1",
+        "mw": 653.73,
+        "logp": 4.25,
+        "hbd": 1,
+        "hba": 9,
+        "tpsa": 116.38,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_17",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CCNC(=O)C1",
+        "mw": 615.7,
+        "logp": 5.5,
+        "hbd": 1,
+        "hba": 7,
+        "tpsa": 90.08,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_18",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2[C@H](C)CN1CCN(S(C)(=O)=O)CC1",
+        "mw": 708.86,
+        "logp": 5.11,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_19",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2[C@@H](C)CN1CCN(S(C)(=O)=O)CC1",
+        "mw": 708.86,
+        "logp": 5.11,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_20",
+        "smiles": "CCS(=O)(=O)N1CCN([C@H](C)Cn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)C[C@@H]1C",
+        "mw": 736.91,
+        "logp": 5.72,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_21",
+        "smiles": "CCS(=O)(=O)N1CCN([C@@H](C)Cn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)C[C@@H]1C",
+        "mw": 736.91,
+        "logp": 5.72,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_22",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2C[C@@H](C)N1CCN(S(C)(=O)=O)[C@@H](C)C1",
+        "mw": 722.88,
+        "logp": 5.33,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_23",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2C[C@H](C)N1CCN(S(C)(=O)=O)[C@@H](C)C1",
+        "mw": 722.88,
+        "logp": 5.33,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_24",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCCN(S(C)(=O)=O)CC1",
+        "mw": 722.88,
+        "logp": 5.33,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_25",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4cc(F)c(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCN(S(C)(=O)=O)CC1",
+        "mw": 726.85,
+        "logp": 5.08,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_26",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CN(CC(C)C)C(=O)CO1",
+        "mw": 673.78,
+        "logp": 5.86,
+        "hbd": 0,
+        "hba": 8,
+        "tpsa": 90.52,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_27",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CCC(NS(C)(=O)=O)CC1",
+        "mw": 693.84,
+        "logp": 6.08,
+        "hbd": 1,
+        "hba": 8,
+        "tpsa": 107.15,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_28",
+        "smiles": "CCS(=O)(=O)NC1CCC(Cn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)CC1",
+        "mw": 707.87,
+        "logp": 6.47,
+        "hbd": 1,
+        "hba": 8,
+        "tpsa": 107.15,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_29",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ncc(CC(F)(F)F)nc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCN(S(C)(=O)=O)CC1",
+        "mw": 710.83,
+        "logp": 3.73,
+        "hbd": 0,
+        "hba": 11,
+        "tpsa": 127.38,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_30",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CCCCN1CCN(S(C)(=O)=O)CC1",
+        "mw": 722.88,
+        "logp": 5.33,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 10
+      },
+      {
+        "name": "mol_31",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4cnc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCN(S(C)(=O)=O)CC1",
+        "mw": 709.84,
+        "logp": 4.33,
+        "hbd": 0,
+        "hba": 10,
+        "tpsa": 114.49,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_32",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CN(C)C(=O)CN1",
+        "mw": 630.72,
+        "logp": 4.4,
+        "hbd": 1,
+        "hba": 8,
+        "tpsa": 93.32,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_33",
+        "smiles": "COc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2C(C)CN1CCN(S(C)=O)CC1",
+        "mw": 708.86,
+        "logp": 5.14,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 93.76,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_34",
+        "smiles": "COc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCN(S(C)=O)CC1",
+        "mw": 708.85,
+        "logp": 4.97,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 93.76,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_35",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CNC(=O)C1",
+        "mw": 601.68,
+        "logp": 5.11,
+        "hbd": 1,
+        "hba": 7,
+        "tpsa": 90.08,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_36",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC1CCC(=O)N1",
+        "mw": 601.68,
+        "logp": 5.25,
+        "hbd": 1,
+        "hba": 7,
+        "tpsa": 90.08,
+        "rot_bonds": 6
+      },
+      {
+        "name": "mol_37",
+        "smiles": "CCS(=O)N1CCCN(C(C)Cn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)CC1",
+        "mw": 720.91,
+        "logp": 6.05,
+        "hbd": 0,
+        "hba": 8,
+        "tpsa": 84.53,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_38",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)c(F)c24)C3)ccc2c1cc(C#N)n2C[C@H](C)N1CCN(S(C)(=O)=O)CC1",
+        "mw": 726.85,
+        "logp": 5.08,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_39",
+        "smiles": "CNc1nc(N2CC3(CCN(Cc4ccc5c(cc(C#N)n5C[C@@H]5CNC(=O)CO5)c4C)CC3)C2)c2cc(CC(F)(F)F)ccc2n1",
+        "mw": 646.72,
+        "logp": 4.53,
+        "hbd": 2,
+        "hba": 9,
+        "tpsa": 111.34,
+        "rot_bonds": 7
+      },
+      {
+        "name": "mol_40",
+        "smiles": "CC(=O)NC12CC(Cn3c(C#N)cc4c(C)c(CN5CCC6(CC5)CN(c5ncnc7ccc(CC(F)(F)F)cc57)C6)ccc43)(C1)C2",
+        "mw": 641.74,
+        "logp": 6.03,
+        "hbd": 1,
+        "hba": 7,
+        "tpsa": 90.08,
+        "rot_bonds": 7
+      },
+      {
+        "name": "mol_41",
+        "smiles": "CNC(=O)NC12CC(Cn3c(C#N)cc4c(C)c(CN5CCC6(CC5)CN(c5ncnc7ccc(CC(F)(F)F)cc57)C6)ccc43)(C1)C2",
+        "mw": 656.76,
+        "logp": 5.82,
+        "hbd": 2,
+        "hba": 7,
+        "tpsa": 102.11,
+        "rot_bonds": 7
+      },
+      {
+        "name": "mol_42",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC12CC(NS(N)(=O)=O)(C1)C2",
+        "mw": 678.79,
+        "logp": 4.69,
+        "hbd": 2,
+        "hba": 8,
+        "tpsa": 133.17,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_43",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC12CC(N3CC(=O)NS3(=O)=O)(C1)C2",
+        "mw": 718.81,
+        "logp": 4.57,
+        "hbd": 1,
+        "hba": 9,
+        "tpsa": 127.46,
+        "rot_bonds": 7
+      },
+      {
+        "name": "mol_44",
+        "smiles": "C=CC(=O)N1CCN(C(C)Cn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)CC1",
+        "mw": 684.81,
+        "logp": 5.69,
+        "hbd": 0,
+        "hba": 8,
+        "tpsa": 84.53,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_45",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCN(S(=O)(=O)C(C)C)CC1",
+        "mw": 736.91,
+        "logp": 5.72,
+        "hbd": 0,
+        "hba": 9,
+        "tpsa": 101.6,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_46",
+        "smiles": "C=CC(=O)N1CCN(CCCCn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)CC1",
+        "mw": 698.84,
+        "logp": 6.08,
+        "hbd": 0,
+        "hba": 8,
+        "tpsa": 84.53,
+        "rot_bonds": 10
+      },
+      {
+        "name": "mol_47",
+        "smiles": "C=CC(=O)N1CCN(CCCn2c(C#N)cc3c(C)c(CN4CCC5(CC4)CN(c4ncnc6ccc(CC(F)(F)F)cc46)C5)ccc32)CC1",
+        "mw": 684.81,
+        "logp": 5.69,
+        "hbd": 0,
+        "hba": 8,
+        "tpsa": 84.53,
+        "rot_bonds": 9
+      },
+      {
+        "name": "mol_48",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)nc24)C3)ccc2c1cc(C#N)n2CC(C)N1CCN(S(C)(=O)=O)CC1",
+        "mw": 709.84,
+        "logp": 4.33,
+        "hbd": 0,
+        "hba": 10,
+        "tpsa": 114.49,
+        "rot_bonds": 8
+      },
+      {
+        "name": "mol_49",
+        "smiles": "Cc1c(CN2CCC3(CC2)CN(c2ncnc4ccc(CC(F)(F)F)cc24)C3)ccc2[nH]c(C#N)cc12",
+        "mw": 504.56,
+        "logp": 5.5,
+        "hbd": 1,
+        "hba": 5,
+        "tpsa": 71.84,
+        "rot_bonds": 4
+      }
+    ]
+  },
+  "decoys": {
+    "count": 17,
+    "per_active": [
+      1,
+      3,
+      3,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+    ],
+    "relaxations": 150
+  },
+  "classifier": {
+    "metrics": {
+      "cv_accuracy": 1.0,
+      "cv_accuracy_std": 0.0,
+      "cv_auc_roc": 1.0,
+      "cv_auc_std": 0.0,
+      "cv_precision": 1.0,
+      "cv_recall": 1.0,
+      "train_accuracy": 1.0,
+      "train_auc_roc": 1.0,
+      "n_actives": 50,
+      "n_decoys": 17,
+      "n_total": 67,
+      "n_folds": 5
+    }
+  },
+  "fragments": {
+    "total": 156,
+    "top_fragments": [
+      {
+        "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1C",
+        "score": 0.3269883651496242,
+        "mw": 182.23,
+        "logp": 2.38,
+        "num_atoms": 14,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_0",
+          "mol_1",
+          "mol_3",
+          "mol_4",
+          "mol_5",
+          "mol_6",
+          "mol_7",
+          "mol_8",
+          "mol_10",
+          "mol_11",
+          "mol_12",
+          "mol_16",
+          "mol_17",
+          "mol_26",
+          "mol_27",
+          "mol_28",
+          "mol_32",
+          "mol_35",
+          "mol_36",
+          "mol_39",
+          "mol_40",
+          "mol_41",
+          "mol_42",
+          "mol_43"
+        ]
+      },
+      {
+        "smiles": "*CCn1c(C#N)cc2c(C)c(C*)ccc21",
+        "score": 0.3269883651496242,
+        "mw": 196.25,
+        "logp": 2.84,
+        "num_atoms": 15,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_2"
+        ]
+      },
+      {
+        "smiles": "*Cc1ccc2c(cc(C#N)n2*)c1C",
+        "score": 0.28698836514962417,
+        "mw": 168.2,
+        "logp": 2.18,
+        "num_atoms": 13,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_0",
+          "mol_1",
+          "mol_2",
+          "mol_3",
+          "mol_4",
+          "mol_5",
+          "mol_6",
+          "mol_7",
+          "mol_8",
+          "mol_9",
+          "mol_10",
+          "mol_11",
+          "mol_12",
+          "mol_13",
+          "mol_14",
+          "mol_16",
+          "mol_17",
+          "mol_18",
+          "mol_19",
+          "mol_20",
+          "mol_21",
+          "mol_22",
+          "mol_23",
+          "mol_24",
+          "mol_25",
+          "mol_26",
+          "mol_27",
+          "mol_28",
+          "mol_29",
+          "mol_30",
+          "mol_31",
+          "mol_32",
+          "mol_35",
+          "mol_36",
+          "mol_37",
+          "mol_38",
+          "mol_39",
+          "mol_40",
+          "mol_41",
+          "mol_42",
+          "mol_43",
+          "mol_44",
+          "mol_45",
+          "mol_46",
+          "mol_47",
+          "mol_48"
+        ]
+      },
+      {
+        "smiles": "*Cc1ccc2c(cc(C#N)n2*)c1OC",
+        "score": 0.2613317856617425,
+        "mw": 184.2,
+        "logp": 1.88,
+        "num_atoms": 14,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_33",
+          "mol_34"
+        ]
+      },
+      {
+        "smiles": "*c1ccc2ncnc(*)c2c1",
+        "score": 0.226941065567789,
+        "mw": 128.13,
+        "logp": -0.02,
+        "num_atoms": 10,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_0",
+          "mol_1",
+          "mol_2",
+          "mol_3",
+          "mol_4",
+          "mol_5",
+          "mol_6",
+          "mol_7",
+          "mol_9",
+          "mol_10",
+          "mol_11",
+          "mol_12",
+          "mol_13",
+          "mol_14",
+          "mol_15",
+          "mol_16",
+          "mol_17",
+          "mol_18",
+          "mol_19",
+          "mol_20",
+          "mol_21",
+          "mol_22",
+          "mol_23",
+          "mol_24",
+          "mol_26",
+          "mol_27",
+          "mol_28",
+          "mol_30",
+          "mol_32",
+          "mol_33",
+          "mol_34",
+          "mol_35",
+          "mol_36",
+          "mol_37",
+          "mol_40",
+          "mol_41",
+          "mol_42",
+          "mol_43",
+          "mol_44",
+          "mol_45",
+          "mol_46",
+          "mol_47",
+          "mol_49"
+        ]
+      },
+      {
+        "smiles": "*Cc1ccc2[nH]c(C#N)cc2c1C",
+        "score": 0.2075009909156355,
+        "mw": 169.21,
+        "logp": 2.4,
+        "num_atoms": 13,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_49"
+        ]
+      },
+      {
+        "smiles": "*c1cc2c(*)ncnc2cc1F",
+        "score": 0.19188083304222522,
+        "mw": 146.12,
+        "logp": 0.12,
+        "num_atoms": 11,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_25"
+        ]
+      },
+      {
+        "smiles": "*c1cc2c(*)ncnc2cn1",
+        "score": 0.18188083304222524,
+        "mw": 129.12,
+        "logp": -0.63,
+        "num_atoms": 10,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_31"
+        ]
+      },
+      {
+        "smiles": "*N1CCC2(CC1)CN(*)C2",
+        "score": 0.1476042487682165,
+        "mw": 124.19,
+        "logp": 0.31,
+        "num_atoms": 9,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_0",
+          "mol_1",
+          "mol_2",
+          "mol_3",
+          "mol_4",
+          "mol_5",
+          "mol_6",
+          "mol_7",
+          "mol_8",
+          "mol_9",
+          "mol_10",
+          "mol_11",
+          "mol_12",
+          "mol_13",
+          "mol_14",
+          "mol_15",
+          "mol_16",
+          "mol_17",
+          "mol_18",
+          "mol_19",
+          "mol_20",
+          "mol_21",
+          "mol_22",
+          "mol_23",
+          "mol_24",
+          "mol_25",
+          "mol_26",
+          "mol_27",
+          "mol_28",
+          "mol_29",
+          "mol_30",
+          "mol_31",
+          "mol_32",
+          "mol_33",
+          "mol_34",
+          "mol_35",
+          "mol_36",
+          "mol_37",
+          "mol_38",
+          "mol_39",
+          "mol_40",
+          "mol_41",
+          "mol_42",
+          "mol_43",
+          "mol_44",
+          "mol_45",
+          "mol_46",
+          "mol_47",
+          "mol_48",
+          "mol_49"
+        ]
+      },
+      {
+        "smiles": "*Cc1cc2cc(C#N)n(*)c2cc1OC",
+        "score": 0.14705403892636862,
+        "mw": 184.2,
+        "logp": 1.88,
+        "num_atoms": 14,
+        "source": "active_decomposition",
+        "parents": [
+          "mol_15"
+        ]
+      }
+    ]
+  },
+  "linking": {
+    "total_generated": 339,
+    "from_brics": 320,
+    "from_merging": 19,
+    "with_3d": 271,
+    "final_count": 272
+  },
+  "top_molecules": [
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCCNC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6704,
+      "activity_score": 0.473,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7043,
+      "mw": 366.45,
+      "logp": 2.08,
+      "hbd": 1,
+      "hba": 5,
+      "tpsa": 66.53,
+      "has_3d": true,
+      "energy": 75.96,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2957,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2957,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCNC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6671,
+      "activity_score": 0.463,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7105,
+      "mw": 352.42,
+      "logp": 1.69,
+      "hbd": 1,
+      "hba": 5,
+      "tpsa": 66.53,
+      "has_3d": true,
+      "energy": 69.44,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2895,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2895,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2*)c1CCCNC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6669,
+      "activity_score": 0.4487,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7414,
+      "mw": 352.42,
+      "logp": 1.88,
+      "hbd": 1,
+      "hba": 5,
+      "tpsa": 66.53,
+      "has_3d": true,
+      "energy": 68.97,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2586,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2586,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2*)c1CCNC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6637,
+      "activity_score": 0.4387,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7478,
+      "mw": 338.39,
+      "logp": 1.49,
+      "hbd": 1,
+      "hba": 5,
+      "tpsa": 66.53,
+      "has_3d": true,
+      "energy": 67.47,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2522,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2522,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCCOC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6636,
+      "activity_score": 0.453,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7155,
+      "mw": 367.43,
+      "logp": 2.5,
+      "hbd": 0,
+      "hba": 5,
+      "tpsa": 63.73,
+      "has_3d": true,
+      "energy": 73.55,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2845,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2845,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCCCC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6623,
+      "activity_score": 0.453,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7091,
+      "mw": 365.46,
+      "logp": 3.73,
+      "hbd": 0,
+      "hba": 4,
+      "tpsa": 54.5,
+      "has_3d": true,
+      "energy": 73.24,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2909,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2909,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCCC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6618,
+      "activity_score": 0.453,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7064,
+      "mw": 351.43,
+      "logp": 3.34,
+      "hbd": 0,
+      "hba": 4,
+      "tpsa": 54.5,
+      "has_3d": true,
+      "energy": 69.79,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2936,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2936,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6612,
+      "activity_score": 0.453,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7037,
+      "mw": 337.41,
+      "logp": 2.95,
+      "hbd": 0,
+      "hba": 4,
+      "tpsa": 54.5,
+      "has_3d": true,
+      "energy": 67.99,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2963,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2963,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCC(=O)N*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6612,
+      "activity_score": 0.4588,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.6903,
+      "mw": 366.4,
+      "logp": 1.56,
+      "hbd": 1,
+      "hba": 5,
+      "tpsa": 83.6,
+      "has_3d": true,
+      "energy": 69.33,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.3097,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.3097,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    },
+    {
+      "smiles": "*Cc1ccc2c(cc(C#N)n2C*)c1CCOC*c1ccc2ncnc(*)c2c1",
+      "composite_score": 0.6604,
+      "activity_score": 0.443,
+      "druglikeness": 1.0,
+      "sa_score": 0.7778,
+      "sa_raw": 3.0,
+      "diversity": 0.7217,
+      "mw": 353.41,
+      "logp": 2.11,
+      "hbd": 0,
+      "hba": 5,
+      "tpsa": 63.73,
+      "has_3d": true,
+      "energy": 74.46,
+      "source": "brics",
+      "novelty": "Novel",
+      "max_db_similarity": 0.2783,
+      "closest_hit": "Input Active",
+      "db_details": {
+        "internal": {
+          "found": false,
+          "similarity": 0.2783,
+          "source": "Input Actives",
+          "match_type": "none"
+        },
+        "pubchem": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "PubChem",
+          "match_type": "none"
+        },
+        "chembl": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "ChEMBL",
+          "match_type": "none"
+        },
+        "reaxys": {
+          "found": false,
+          "similarity": 0.0,
+          "hit_id": null,
+          "source": "Reaxys",
+          "match_type": "skipped",
+          "error": "No API key provided. Set REAXYS_API_KEY environment variable."
+        }
+      }
+    }
+  ],
+  "novelty": {
+    "novel": 10,
+    "similar": 0,
+    "known": 0
+  }
+}
